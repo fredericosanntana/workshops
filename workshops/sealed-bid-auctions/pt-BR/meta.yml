@@ -1,0 +1,22 @@
+title: Leilões de lance fechado em uma blockchain pública
+language: pt-BR
+authors:
+  - name: Ahmed Ali
+    url: https://github.com/ahmedali8
+translators:
+  - name: Frederico Santana
+    url: https://github.com/fredericosanntana
+maintainers: [Ahmed Ali]
+level: intermediate
+duration: 1 hora
+prerequisites: [getting-started]
+track: fundamentals
+order: 2
+last_updated: 2026-12-28
+tested_with:
+  foundry: 1.8.3
+  solidity: 0.8.36
+translated_from: en@2026-12-09
+links:
+  slides: https://github.com/ahmedali8/avalancheteam1-builders-brunch-workshops/blob/main/packages/sealed-bid-auctions/part1-public-blockchain/builders-brunch-20260923.pdf
+  code: https://github.com/ahmedali8/avalancheteam1-builders-brunch-workshops/tree/main/packages/sealed-bid-auctions
